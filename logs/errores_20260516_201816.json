@@ -1,0 +1,1066 @@
+[
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 42,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 70,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 72,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 71,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 8,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 36,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 5,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 95,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 9,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 62,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 54,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 75,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 74,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 91,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 18,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 63,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 61,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 54,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 81,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 84,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 57,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 25,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 67,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 8,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 15,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 57,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 56,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 93,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 31,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 51,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 70,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 30,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 91,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 65,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 69,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 56,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 34,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 1,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 60,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 2,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 97,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 30,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 29,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 37,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 19,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 83,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 4,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 55,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 74,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 33,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 19,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 80,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 55,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 5,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 16,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 77,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 89,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 68,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 48,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 80,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 31,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 56,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 24,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 72,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 56,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 68,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 42,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 43,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 15,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 16,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 26,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 4,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 26,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 82,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 6,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 9,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 12,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 89,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 58,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 97,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 52,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 3,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 77,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 83,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 3,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 73,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 74,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 52,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 35,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 20,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 53,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 29,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 17,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 88,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 53,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 98,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 97,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 75,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 35,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 11,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 56,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 84,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 79,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 55,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 61,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 60,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 85,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 14,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 47,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 6,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 52,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 61,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 94,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 100,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 36,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 55,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 9,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 67,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 13,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 35,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 99,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 77,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 90,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 55,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 6,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 80,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 92,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 62,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 1,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 46,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 100,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 5,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 50,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 77,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 60,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 75,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 80,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 58,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 2,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 99,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 96,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 84,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 18,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 74,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 99,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 49,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 78,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 60,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 31,
+    "campo": "calificacion",
+    "valor": "cuatro",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 15,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 44,
+    "campo": "calificacion",
+    "valor": "3/5",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  },
+  {
+    "tabla": "Resenias_Usuarios",
+    "id": 93,
+    "campo": "calificacion",
+    "valor": "bueno",
+    "error": "Calificacion debe ser entero entre 1 y 5"
+  }
+]

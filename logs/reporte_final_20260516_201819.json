@@ -1,0 +1,146 @@
+{
+  "fecha": "2026-05-16T20:18:19.919017",
+  "registros_con_error": 152,
+  "errores_detalle": [
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 42,
+      "campo": "calificacion",
+      "valor": "cuatro",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 70,
+      "campo": "calificacion",
+      "valor": "3/5",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 72,
+      "campo": "calificacion",
+      "valor": "3/5",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 71,
+      "campo": "calificacion",
+      "valor": "cuatro",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 8,
+      "campo": "calificacion",
+      "valor": "3/5",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 36,
+      "campo": "calificacion",
+      "valor": "cuatro",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 5,
+      "campo": "calificacion",
+      "valor": "bueno",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 95,
+      "campo": "calificacion",
+      "valor": "bueno",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 9,
+      "campo": "calificacion",
+      "valor": "bueno",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 62,
+      "campo": "calificacion",
+      "valor": "bueno",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 54,
+      "campo": "calificacion",
+      "valor": "3/5",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 75,
+      "campo": "calificacion",
+      "valor": "cuatro",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 74,
+      "campo": "calificacion",
+      "valor": "3/5",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 91,
+      "campo": "calificacion",
+      "valor": "bueno",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 18,
+      "campo": "calificacion",
+      "valor": "bueno",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 63,
+      "campo": "calificacion",
+      "valor": "cuatro",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 61,
+      "campo": "calificacion",
+      "valor": "3/5",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 54,
+      "campo": "calificacion",
+      "valor": "bueno",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 81,
+      "campo": "calificacion",
+      "valor": "3/5",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    },
+    {
+      "tabla": "Resenias_Usuarios",
+      "id": 84,
+      "campo": "calificacion",
+      "valor": "bueno",
+      "error": "Calificacion debe ser entero entre 1 y 5"
+    }
+  ]
+}

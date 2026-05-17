@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "proyecto": "Framework de Calidad - Biblioteca UNISABANETA",
+  "reglas_sql": {
+    "tipos_prohibidos": [
+      {"campo_patron": "fecha", "tipo_incorrecto": "VARCHAR", "tipo_correcto": "DATE", "mensaje": "Los campos de fecha deben ser DATE, no VARCHAR"},
+      {"campo_patron": "calificacion", "tipo_incorrecto": "VARCHAR", "tipo_correcto": "SMALLINT", "mensaje": "Las calificaciones deben ser numericas"},
+      {"campo_patron": "libros_prestados", "tipo_incorrecto": "TEXT", "tipo_correcto": "TABLA_RELACIONAL", "mensaje": "Listas separadas por comas violan la 1FN"},
+      {"campo_patron": "categoria_y_descripcion", "tipo_incorrecto": "TEXT", "tipo_correcto": "COLUMNAS_SEPARADAS", "mensaje": "Campos combinados violan la 1FN"}
+    ],
+    "palabras_clave_prohibidas": ["DROP DATABASE", "TRUNCATE", "DELETE FROM", "ALTER TABLE DROP"],
+    "violaciones_1fn": ["libros_prestados", "categoria_y_descripcion"],
+    "tablas_requeridas_normalizadas": ["Libros", "Autores", "Usuarios", "Prestamos", "Prestamo_Detalle", "Categorias", "Editoriales", "Sedes", "Inventario", "Resenas"]
+  },
+  "reglas_datos": {
+    "Usuarios": {
+      "correo": {"debe_contener": "@", "debe_contener_dominio": ".", "longitud_minima": 6, "longitud_maxima": 255, "mensaje_error": "El correo debe tener formato valido"},
+      "nombre": {"longitud_minima": 2, "longitud_maxima": 150, "no_puede_ser_nulo": true, "mensaje_error": "El nombre no puede estar vacio"},
+      "apellido": {"longitud_minima": 2, "longitud_maxima": 150, "no_puede_ser_nulo": true, "mensaje_error": "El apellido no puede estar vacio"}
+    },
+    "Libros": {
+      "titulo": {"longitud_minima": 2, "longitud_maxima": 255, "no_puede_ser_nulo": true, "mensaje_error": "El titulo no puede estar vacio"},
+      "isbn": {"longitud_minima": 10, "longitud_maxima": 20, "mensaje_error": "El ISBN debe tener entre 10 y 20 caracteres"},
+      "fecha_publicacion": {"formato": "YYYY-MM-DD", "anio_minimo": 1450, "anio_maximo": 2026, "mensaje_error": "La fecha de publicacion debe ser valida"}
+    },
+    "Resenas": {
+      "calificacion": {"tipo": "entero", "valor_minimo": 1, "valor_maximo": 5, "mensaje_error": "La calificacion debe ser un entero entre 1 y 5"},
+      "comentario": {"longitud_minima": 5, "longitud_maxima": 2000, "mensaje_error": "El comentario debe tener al menos 5 caracteres"}
+    },
+    "Prestamos": {
+      "estado_prestamo": {"valores_permitidos": ["ACTIVO", "DEVUELTO", "VENCIDO"], "mensaje_error": "Estado invalido"},
+      "fecha_devolucion_esperada": {"debe_ser_posterior_a": "fecha_salida", "mensaje_error": "La fecha de devolucion debe ser posterior a la de salida"}
+    },
+    "Inventario": {
+      "cantidad_total": {"tipo": "entero", "valor_minimo": 0, "mensaje_error": "La cantidad total no puede ser negativa"},
+      "cantidad_disponible": {"tipo": "entero", "valor_minimo": 0, "debe_ser_menor_o_igual_a": "cantidad_total", "mensaje_error": "Cantidad disponible invalida"}
+    }
+  },
+  "reglas_calidad_script_legacy": {
+    "Biblioteca_Data": {
+      "fecha_publicacion": {"tipo_detectado": "VARCHAR(50)", "error": "TIPO_INCORRECTO", "severidad": "ALTA", "correccion": "Cambiar a tipo DATE"},
+      "categoria_y_descripcion": {"tipo_detectado": "TEXT", "error": "CAMPO_COMBINADO_1FN", "severidad": "ALTA", "correccion": "Separar en columnas id_categoria (FK) y descripcion"}
+    },
+    "Prestamos_Crudos": {
+      "libros_prestados": {"tipo_detectado": "TEXT", "error": "LISTA_SEPARADA_COMAS_1FN", "severidad": "CRITICA", "correccion": "Crear tabla Prestamo_Detalle con FK"},
+      "id_prestamo": {"tipo_detectado": "INT sin PRIMARY KEY", "error": "FALTA_CLAVE_PRIMARIA", "severidad": "ALTA", "correccion": "Agregar PRIMARY KEY o SERIAL"}
+    },
+    "Inventario_Sedes": {
+      "libro_asociado": {"tipo_detectado": "VARCHAR(255) sin FK", "error": "FALTA_INTEGRIDAD_REFERENCIAL", "severidad": "ALTA", "correccion": "Cambiar a FK id_libro referenciando Libros"}
+    },
+    "Resenias_Usuarios": {
+      "calificacion": {"tipo_detectado": "VARCHAR(10)", "error": "TIPO_INCORRECTO", "severidad": "MEDIA", "correccion": "Cambiar a SMALLINT con CHECK (1-5)"}
+    }
+  }
+}

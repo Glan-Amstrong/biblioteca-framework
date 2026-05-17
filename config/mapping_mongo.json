@@ -1,0 +1,103 @@
+{
+  "version": "1.0",
+  "descripcion": "Mapeo de columnas PostgreSQL a campos MongoDB",
+  "colecciones": {
+    "books": {
+      "tabla_origen": "Libros",
+      "join_tablas": ["Autores", "Categorias", "Editoriales"],
+      "campos": {
+        "_id": {"columna": "id_libro", "tipo": "ObjectId"},
+        "title": {"columna": "titulo", "tipo": "String"},
+        "isbn": {"columna": "isbn", "tipo": "String"},
+        "publication_date": {"columna": "fecha_publicacion", "tipo": "Date"},
+        "author": {
+          "tipo": "embedded",
+          "tabla": "Autores",
+          "join_on": "id_autor",
+          "campos": {
+            "first_name": "nombre",
+            "last_name": "apellido",
+            "nationality": "nacionalidad"
+          }
+        },
+        "category": {
+          "tipo": "embedded",
+          "tabla": "Categorias",
+          "join_on": "id_categoria",
+          "campos": {
+            "name": "nombre_categoria",
+            "description": "descripcion"
+          }
+        },
+        "publisher": {
+          "tipo": "embedded",
+          "tabla": "Editoriales",
+          "join_on": "id_editorial",
+          "campos": {
+            "name": "nombre_editorial",
+            "country": "pais",
+            "website": "sitio_web"
+          }
+        }
+      }
+    },
+    "users": {
+      "tabla_origen": "Usuarios",
+      "campos": {
+        "_id": {"columna": "id_usuario", "tipo": "ObjectId"},
+        "first_name": {"columna": "nombre", "tipo": "String"},
+        "last_name": {"columna": "apellido", "tipo": "String"},
+        "email": {"columna": "correo", "tipo": "String"},
+        "phone": {"columna": "telefono", "tipo": "String"},
+        "registration_date": {"columna": "fecha_registro", "tipo": "Date"}
+      }
+    },
+    "loans": {
+      "tabla_origen": "Prestamos",
+      "join_tablas": ["Prestamo_Detalle", "Usuarios"],
+      "campos": {
+        "_id": {"columna": "id_prestamo", "tipo": "ObjectId"},
+        "user_id": {"columna": "id_usuario", "tipo": "ObjectId", "ref": "users"},
+        "checkout_date": {"columna": "fecha_salida", "tipo": "Date"},
+        "due_date": {"columna": "fecha_devolucion_esperada", "tipo": "Date"},
+        "return_date": {"columna": "fecha_devolucion_real", "tipo": "Date"},
+        "status": {"columna": "estado_prestamo", "tipo": "String"},
+        "books": {
+          "tipo": "array",
+          "tabla": "Prestamo_Detalle",
+          "join_on": "id_prestamo",
+          "campos": {"book_id": "id_libro"}
+        }
+      }
+    },
+    "inventory": {
+      "tabla_origen": "Inventario",
+      "join_tablas": ["Sedes"],
+      "campos": {
+        "book_id": {"columna": "id_libro", "tipo": "ObjectId", "ref": "books"},
+        "branch": {
+          "tipo": "embedded",
+          "tabla": "Sedes",
+          "join_on": "id_sede",
+          "campos": {
+            "name": "nombre_sede",
+            "location": "ubicacion"
+          }
+        },
+        "total_copies": {"columna": "cantidad_total", "tipo": "Integer"},
+        "available_copies": {"columna": "cantidad_disponible", "tipo": "Integer"}
+      }
+    },
+    "reviews": {
+      "tabla_origen": "Resenas",
+      "campos": {
+        "_id": {"columna": "id_resena", "tipo": "ObjectId"},
+        "user_id": {"columna": "id_usuario", "tipo": "ObjectId", "ref": "users"},
+        "book_id": {"columna": "id_libro", "tipo": "ObjectId", "ref": "books"},
+        "comment": {"columna": "comentario", "tipo": "String"},
+        "rating": {"columna": "calificacion", "tipo": "Integer"},
+        "review_date": {"columna": "fecha_resena", "tipo": "Date"}
+      }
+    }
+  }
+}
